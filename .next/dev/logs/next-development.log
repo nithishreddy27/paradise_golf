@@ -1,0 +1,106 @@
+[00:00:02.429] Server  LOG      ✓ Ready in 1585ms
+[00:02:05.921] Server  LOG      ○ Compiling / ...
+[00:02:10.328] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:10.675] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:10.675] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:10.675] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764204662007}
+[00:02:29.554] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/courses/332c7666-349c-477b-b389-2367fd45774a color: rgb(120, 120, 120) color: inherit {"dp":"/courses/[id]","o":"http://localhost:3000/courses/332c7666-349c-477b-b389-2367fd45774a","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764204680983}
+[00:02:30.020] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `CoursePage`. 
+[00:02:34.165] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764204685556}
+[00:03:40.271] Server  LOG      ✓ Compiled in 186ms
+[00:04:02.690] Server  ERROR    ⨯ ./package.json:10:3
+Error parsing package.json file
+   8 |     "lint": "eslint .",
+   9 |     "start": "next start",
+> 10 |   },
+     |   ^
+  11 |   "dependencies": {
+  12 |     "@hookform/resolvers": "^3.10.0",
+  13 |     "@radix-ui/react-accordion": "1.2.2",
+
+package.json is not parseable: invalid JSON: trailing comma at line 10 column 3
+
+
+[00:04:03.682] Browser ERROR   ./package.json:10:3
+Error parsing package.json file
+   8 |     "lint": "eslint .",
+   9 |     "start": "next start",
+> 10 |   },
+     |   ^
+  11 |   "dependencies": {
+  12 |     "@hookform/resolvers": "^3.10.0",
+  13 |     "@radix-ui/react-accordion": "1.2.2",
+
+package.json is not parseable: invalid JSON: trailing comma at line 10 column 3
+[00:04:05.707] Browser ERROR   ./package.json:10:3
+Error parsing package.json file
+   8 |     "lint": "eslint .",
+   9 |     "start": "next start",
+> 10 |   },
+     |   ^
+  11 |   "dependencies": {
+  12 |     "@hookform/resolvers": "^3.10.0",
+  13 |     "@radix-ui/react-accordion": "1.2.2",
+
+package.json is not parseable: invalid JSON: trailing comma at line 10 column 3
+[00:04:05.707] Browser ERROR   ./package.json:10:3
+Error parsing package.json file
+   8 |     "lint": "eslint .",
+   9 |     "start": "next start",
+> 10 |   },
+     |   ^
+  11 |   "dependencies": {
+  12 |     "@hookform/resolvers": "^3.10.0",
+  13 |     "@radix-ui/react-accordion": "1.2.2",
+
+package.json is not parseable: invalid JSON: trailing comma at line 10 column 3
+[00:04:05.707] Browser ERROR   ./package.json:10:3
+Error parsing package.json file
+   8 |     "lint": "eslint .",
+   9 |     "start": "next start",
+> 10 |   },
+     |   ^
+  11 |   "dependencies": {
+  12 |     "@hookform/resolvers": "^3.10.0",
+  13 |     "@radix-ui/react-accordion": "1.2.2",
+
+package.json is not parseable: invalid JSON: trailing comma at line 10 column 3
+[00:04:07.306] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:07.681] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:04:07.681] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:04:07.681] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764204778950}
+[00:06:18.781] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:19.048] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:06:19.048] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:06:19.048] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764204910484}
+[00:08:18.828] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:19.131] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:08:19.131] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:08:19.131] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764205030560}
+[00:08:39.273] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:39.478] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:08:39.478] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:08:39.478] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764205050915}
+[00:08:43.908] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:44.109] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:08:44.109] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:08:44.109] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764205055538}
+[00:09:09.498] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:09.710] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:09:09.710] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:09:09.710] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764205081150}
+[00:09:14.140] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:14.348] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:09:14.348] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:09:14.348] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764205085785}
+[00:09:16.204] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/courses/332c7666-349c-477b-b389-2367fd45774a color: rgb(120, 120, 120) color: inherit {"dp":"/courses/[id]","o":"http://localhost:3000/courses/332c7666-349c-477b-b389-2367fd45774a","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764205087621}
+[00:09:16.696] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `CoursePage`. 
+[00:09:17.592] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764205088964}
+[00:09:40.219] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:40.438] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:09:40.438] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:09:40.438] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764205111874}
