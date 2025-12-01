@@ -128,7 +128,6 @@ export function SearchFilters({ onSearch, onFilterChange }: SearchFiltersProps) 
           />
         </div>
 
-        {/* Mobile Filter Sheet */}
         <Sheet>
           <SheetTrigger asChild>
             <Button variant="outline" size="icon" className="md:hidden bg-transparent">
@@ -147,7 +146,6 @@ export function SearchFilters({ onSearch, onFilterChange }: SearchFiltersProps) 
         </Sheet>
       </div>
 
-      {/* Desktop Filters */}
       <Card className="hidden md:block">
         <CardHeader>
           <CardTitle className="text-base flex items-center gap-2">

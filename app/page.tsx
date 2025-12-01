@@ -43,8 +43,6 @@ export default function HomePage() {
 
   const applyFiltersAndSearch = () => {
     let result = [...courses]
-
-    // Apply search
     if (searchQuery) {
       const lowerQuery = searchQuery.toLowerCase()
       result = result.filter(
@@ -54,8 +52,6 @@ export default function HomePage() {
           course.description.toLowerCase().includes(lowerQuery),
       )
     }
-
-    // Apply filters
     result = filterCourses(result, filters)
 
     setFilteredCourses(result)
@@ -71,7 +67,6 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen bg-background">
-      {/* Header */}
       <header className="border-b bg-card/50 backdrop-blur-sm sticky top-0 z-10">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
@@ -88,8 +83,6 @@ export default function HomePage() {
           </div>
         </div>
       </header>
-
-      {/* Hero Section */}
       <section className="border-b bg-gradient-to-b from-card/50 to-background">
         <div className="container mx-auto px-4 py-12 md:py-16">
           <div className="mx-auto max-w-3xl text-center">
@@ -103,16 +96,12 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
-      {/* Main Content */}
       <section className="container mx-auto px-4 py-8">
         <div className="grid gap-6 lg:grid-cols-[280px_1fr]">
-          {/* Sidebar Filters */}
           <aside>
             <SearchFilters onSearch={handleSearch} onFilterChange={handleFilterChange} />
           </aside>
 
-          {/* Course Grid */}
           <main>
             <div className="mb-6 flex items-center justify-between">
               <div>
@@ -148,7 +137,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Footer */}
       <footer className="mt-16 border-t bg-card/30">
         <div className="container mx-auto px-4 py-8">
           <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">

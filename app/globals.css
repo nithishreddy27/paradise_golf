@@ -4,7 +4,6 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* <CHANGE> Updated to green golf-themed color palette */
   --background: oklch(0.98 0.005 160);
   --foreground: oklch(0.15 0.01 160);
   --card: oklch(1 0 0);

@@ -56,7 +56,6 @@ export default function CoursePage({ params }: { params: Promise<{ id: string }>
 
   return (
     <div className="min-h-screen bg-background">
-      {/* Header */}
       <header className="border-b bg-card/50 backdrop-blur-sm sticky top-0 z-10">
         <div className="container mx-auto px-4 py-4">
           <Link href="/">
@@ -68,7 +67,6 @@ export default function CoursePage({ params }: { params: Promise<{ id: string }>
         </div>
       </header>
 
-      {/* Hero Image */}
       <div className="relative h-64 md:h-96 overflow-hidden">
         <img src={course.imageUrl || "/placeholder.svg"} alt={course.name} className="h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent" />
@@ -88,10 +86,8 @@ export default function CoursePage({ params }: { params: Promise<{ id: string }>
         </div>
       </div>
 
-      {/* Course Details */}
       <section className="container mx-auto px-4 py-8">
         <div className="grid gap-8 lg:grid-cols-3">
-          {/* Left Column - Details */}
           <div className="lg:col-span-1 space-y-6">
             <Card>
               <CardHeader>
@@ -144,7 +140,6 @@ export default function CoursePage({ params }: { params: Promise<{ id: string }>
             </Card>
           </div>
 
-          {/* Right Column - Membership Tiers */}
           <div className="lg:col-span-2">
             <div className="mb-6">
               <h2 className="text-2xl font-bold mb-2">Membership Tiers</h2>
